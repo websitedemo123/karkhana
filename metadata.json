@@ -1,0 +1,6 @@
+{
+  "name": "Karkhana",
+  "description": "Bangladeshi heritage streetwear and heavyweight workwear storefront featuring Cash on Delivery, 7-day exchange, and curated seasonal drops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
